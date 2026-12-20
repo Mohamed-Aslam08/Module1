@@ -23,3 +23,4 @@ enter a number=4
 even
 
 ## Result
+Thus the python program to check whether the given number is **even** or **odd** using `if...else` statements has been done and verified
