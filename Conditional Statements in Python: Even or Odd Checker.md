@@ -12,7 +12,14 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+a=int(input("enter a number"))
+if a%2==0:
+   print("even")
+else:
+   print("odd)
+   
 ## Output
+enter a number=4
+even
 
 ## Result
